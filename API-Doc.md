@@ -1,5 +1,5 @@
 Welcome to the Zone-Occurrence-Counter wiki!
-# Zone counts API
+## Zone counts API
 
 Get the count of each zone present in the input CSV
 
@@ -7,7 +7,7 @@ Get the count of each zone present in the input CSV
 
 **Method** : `POST`
 
-## Success Response
+### Success Response
 
 ```json
   {
@@ -21,7 +21,7 @@ Get the count of each zone present in the input CSV
         }
   }
 ```
-## Error Response
+### Error Response
 
 ```json
   {
